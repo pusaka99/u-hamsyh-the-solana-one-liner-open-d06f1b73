@@ -4,6 +4,13 @@
 Writes one line of copy pitching Solana to someone who has never used
 the network, to $MAKEFUN_OUTPUT_DIR/entry.txt. Deterministic: the same
 bytes on every run.
+
+The pitch names what the network does best in plain words: a payment
+that settles in about a second for anyone with a phone, with no bank
+and no card machine in between. The scene is a Jakarta food stall,
+because a stall owner paid before the satay hits the grill is a
+moment anyone can picture, and the payoff lands on the last few words.
+No coin, no price, no promised return, no jargon.
 """
 import os
 import sys
